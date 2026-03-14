@@ -1,0 +1,22 @@
+# Node.js
+node_modules/
+
+logs
+*.log
+npm-debug.log*
+
+
+pids
+logs
+*.pid
+*.seed
+*.pid.lock
+
+
+.npm
+
+.eslintcache
+
+.node_repl_history
+
+.env*
